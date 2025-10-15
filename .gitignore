@@ -1,0 +1,18 @@
+# 忽略資料集與大型壓縮檔
+data/
+dataset/
+datasets/
+*.tar.gz
+*.zip
+*.rar
+*.7z
+
+# 忽略模型權重與暫存檔
+*.pt
+*.pth
+*.pkl
+
+# 忽略快取與臨時檔
+__pycache__/
+*.ipynb_checkpoints/
+.DS_Store
